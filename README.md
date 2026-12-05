@@ -1,6 +1,6 @@
 # .NET API - Ejercicios
 
-Colección de ejercicios de APIs RESTful en **ASP.NET Core / .NET 10** agrupados en un único repositorio. Cada proyecto se mantiene independiente en su carpeta para que puedan convivir ejercicios simples con futuros proyectos con su propia solución o configuración de Docker.
+Colección de ejercicios de APIs RESTful en **ASP.NET Core / .NET 10** agrupados en un único repositorio. 
 
 ## Ejecución
 
@@ -9,8 +9,6 @@ Ejecutar un proyecto concreto desde la raíz del repositorio:
 ```bash
 dotnet run --project exercises/FilmsApi
 ```
-
-> Nota: `RestaurantApi` requiere tener levantado SQL Server en Docker (consulta las instrucciones en su carpeta).
 
 ## Índice de ejercicios
 
