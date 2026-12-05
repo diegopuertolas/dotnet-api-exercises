@@ -1,6 +1,6 @@
-using ItIncidents.Api.Enums;
+using ItIncidentsApi.Enums;
 
-namespace ItIncidents.Api.Models;
+namespace ItIncidentsApi.Models;
 
 public class Incident
 {

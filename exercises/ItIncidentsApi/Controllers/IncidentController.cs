@@ -1,9 +1,9 @@
-using ItIncidents.Api.DTO;
-using ItIncidents.Api.Models;
-using ItIncidents.Repositories;
+using ItIncidentsApi.DTO;
+using ItIncidentsApi.Models;
+using ItIncidentsApi.Repositories;
 using Microsoft.AspNetCore.Mvc;
 
-namespace ItIncidents.Api.Controllers;
+namespace ItIncidentsApi.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]

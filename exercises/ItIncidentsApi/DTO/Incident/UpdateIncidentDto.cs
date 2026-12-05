@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace ItIncidents.Api.DTO;
+namespace ItIncidentsApi.DTO;
 
 public class UpdateIncidentDto
 {

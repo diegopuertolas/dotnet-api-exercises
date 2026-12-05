@@ -1,6 +1,6 @@
-using ItIncidents.Api.Models;
+using ItIncidentsApi.Models;
 
-namespace ItIncidents.Repositories;
+namespace ItIncidentsApi.Repositories;
 
 public interface IIncidentsRepository
 {

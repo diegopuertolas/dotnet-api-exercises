@@ -1,4 +1,4 @@
-namespace ItIncidents.Api.Enums;
+namespace ItIncidentsApi.Enums;
 
 public enum IncidentStatus
 {

@@ -1,4 +1,4 @@
-using ItIncidents.Repositories;
+using ItIncidentsApi.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 
