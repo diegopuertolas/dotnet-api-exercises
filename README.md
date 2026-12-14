@@ -18,6 +18,7 @@ dotnet run --project exercises/FilmsApi
 | [ItIncidentsApi](./exercises/ItIncidentsApi) | API RESTful usando DTOs y capa Repositorio | [`exercises/ItIncidentsApi`](./exercises/ItIncidentsApi) | `dotnet run --project exercises/ItIncidentsApi` |
 | [ReservasDeportivasApi](./exercises/ReservasDeportivasApi) | Prueba práctica de API REST en memoria | [`exercises/ReservasDeportivasApi`](./exercises/ReservasDeportivasApi) | `dotnet run --project exercises/ReservasDeportivasApi` |
 | [RestaurantApi](./exercises/RestaurantApi) | API RESTful con capa Repositorio, SQL Server (Docker) y ADO.NET | [`exercises/RestaurantApi`](./exercises/RestaurantApi) | `dotnet run --project exercises/RestaurantApi` |
+| [ProductsApi](./exercises/ProductsApi) | Prueba práctica de API RESTful con capa Repositorio, SQL Server (Docker) y ADO.NET | [`exercises/ProductsApi`](./exercises/ProductsApi) | `dotnet run --project exercises/ProductsApi` |
 
 ---
 
